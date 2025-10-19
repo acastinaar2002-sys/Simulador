@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Sistemas de Ecuaciones Lineales",
+  "description": "Un simulador interactivo para resolver sistemas de dos ecuaciones lineales usando los métodos de reducción, igualación, sustitución y gráfico. Proporciona soluciones paso a paso, clasifica el sistema y permite exportar los resultados a PDF.",
+  "requestFramePermissions": []
+}
